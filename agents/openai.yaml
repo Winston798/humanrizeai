@@ -1,4 +1,4 @@
 interface:
   display_name: "humanrizeai"
-  short_description: "自动降 AI 的 Codex skill，支持长文十路并发降 AI、自动合并和保守查错"
-  default_prompt: "使用 $humanrizeai 帮我把以下文章自动降 AI，自动分批并发提交、合并全文，保守查错并作必要最小修正后交付。"
+  short_description: "MCP 直连，长文降 AI，最多十路并发、每批三版择优，单词错误直接修正并复核全文"
+  default_prompt: "使用 $humanrizeai 通过 MCP 对以下文章分批降 AI，每批通过即停止，单词错误直接修正，其余最多三版择优并复核全文。"

@@ -5,12 +5,17 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Task text, review records and browser state stay local
+# Task text, review records and service receipts stay local
 /work/
 /outputs/
-.playwright-cli/
 .env
 .env.*
 job.json
 authored-report.json
 run.lock
+
+# Local builds and test caches
+/dist/
+.ruff_cache/
+.pytest_cache/
+/humanrizeai.zip
